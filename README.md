@@ -189,7 +189,7 @@
 
 # 💭 Quote
 
-<p align="center">
+<p>
 &#x20; <i>"The best way to predict the future is to create it."</i>
 &#x20; <br/>
 
@@ -197,7 +197,7 @@
 
 ---
 
-<p align="center">
+<p>
 &#x20; ⭐ Keep Learning • Keep Building ⭐
 </p>
 
