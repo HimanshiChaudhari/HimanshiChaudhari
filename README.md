@@ -169,32 +169,32 @@
 
 ---
 
-🧠 Coding Profiles
+---
 
-<p align="center">   <a href="https://leetcode.com/">     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>   </a>   <a href="https://github.com/HimanshiChaudhari">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>   </a> </p>
+# 📈 Coding Profiles
 
-🌐 Connect With Me
+\<p align="center">   \<a href="[https://leetcode.com/u/Himanshichaudhari/](https://leetcode.com/u/Himanshichaudhari/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>   \</a>   \<a href="[https://github.com/HimanshiChaudhari](https://github.com/HimanshiChaudhari)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
 
-<p align="center">   <a href="https://github.com/HimanshiChaudhari">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>   </a>   <a href="https://linkedin.com/">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>   </a>   <a href="mailto:">     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>   </a> </p>
+---
 
-💭 Quote
+# 🌐 Connect With Me
 
-"The best way to predict the future is to create it."
+\<p align="center">   \<a href="[https://github.com/HimanshiChaudhari](https://github.com/HimanshiChaudhari)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="mailto\:himanshi.12349\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
 
-<p align="center">   ⭐ Keep Learning • Keep Building </p>
+---
 
-📌 Featured Repositories
+# 💭 Quote
 
-<p align="center">   <a href="https://github.com/HimanshiChaudhari/Heart-Disease-Predection-using-ML">     <img src="https://github-readme-stats.vercel.app/api/pin/?username=HimanshiChaudhari&repo=Heart-Disease-Predection-using-ML&theme=tokyonight" />   </a>   <a href="https://github.com/HimanshiChaudhari/Disney-Plus-Analysis-and-Dashboard">     <img src="https://github-readme-stats.vercel.app/api/pin/?username=HimanshiChaudhari&repo=Disney-Plus-Analysis-and-Dashboard&theme=tokyonight" />   </a>   <a href="https://github.com/HimanshiChaudhari/job-portal">     <img src="https://github-readme-stats.vercel.app/api/pin/?username=HimanshiChaudhari&repo=job-portal&theme=tokyonight" />   </a> </p>
+\<p align="center">
+&#x20; \<i>"The best way to predict the future is to create it."\</i>
+&#x20; \<br/>
 
-📊 Contribution Graph
+\</p>
 
-<p align="center">   <img src="https://github-readme-activity-graph.vercel.app/graph?username=HimanshiChaudhari&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/> </p>
+---
 
-📅 Contribution Activity
+\<p align="center">
+&#x20; ⭐ Keep Learning • Keep Building • Keep Securing ⭐
+\</p>
 
-<p align="center">   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HimanshiChaudhari&theme=tokyonight" width="100%" alt="Contribution Activity"/> </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HimanshiChaudhari&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
-</p>
