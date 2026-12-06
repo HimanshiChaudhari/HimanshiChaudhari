@@ -179,6 +179,7 @@
 # 🌐 Connect With Me
 
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/HimanshiChaudhari)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](www.linkedin.com/in/himanshiii)
 [![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:himanshi.12349@gmail.com)
 
 ---
