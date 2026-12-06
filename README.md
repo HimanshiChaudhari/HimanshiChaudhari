@@ -1,5 +1,5 @@
 <p align="center">
-#Hi 👋, I'm Himanshi Chaudhari
+# Hi 👋, I'm Himanshi Chaudhari
 
 ### 🚀 Data Science Enthusiast | 🤖 Machine Learning & Deep Learning Explorer | 💻 C++ & Python Developer
 
