@@ -8,7 +8,7 @@
 
 # 👩‍💻 About Me
 
-<img align="right" alt="Artificial Intelligence and Machine Learning" width="350" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1000" >
+<img align="right" alt="Artificial Intelligence and Machine Learning" width="350" src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1000" >
 
 - 🎓 B.Tech CSE Student at **Lovely Professional University**
 - 📊 Interested in **Data Science, Data Analytics & Data Engineering**
