@@ -1,10 +1,11 @@
+<p align="center">
 # Hi 👋, I'm Himanshi Chaudhari
 
 ### 🚀 Data Science Enthusiast | 🤖 Machine Learning & Deep Learning Explorer | 💻 C++ & Python Developer
 
 ![Profile Views](https://komarev.com/ghpvc/?username=HimanshiChaudhari&label=Profile%20Views&color=0e75b6&style=flat)
 ![Followers](https://img.shields.io/github/followers/HimanshiChaudhari?label=Followers&style=social)
-
+</p>
 ---
 
 # 👩‍💻 About Me
