@@ -169,33 +169,32 @@
 
 ---
 
-# 📈 GitHub Statistics
+🧠 Coding Profiles
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HimanshiChaudhari&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">   <a href="https://leetcode.com/">     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>   </a>   <a href="https://github.com/HimanshiChaudhari">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>   </a> </p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HimanshiChaudhari&layout=compact&theme=tokyonight&hide_border=true)
+🌐 Connect With Me
 
-![GitHub Streak](https://streak-stats.demolab.com?user=HimanshiChaudhari&theme=tokyonight&hide_border=true)
+<p align="center">   <a href="https://github.com/HimanshiChaudhari">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>   </a>   <a href="https://linkedin.com/">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>   </a>   <a href="mailto:">     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>   </a> </p>
 
----
+💭 Quote
 
-# 🌐 Connect With Me
+"The best way to predict the future is to create it."
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HimanshiChaudhari)
+<p align="center">   ⭐ Keep Learning • Keep Building </p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-8umd.vercel.app/)
+📌 Featured Repositories
 
----
+<p align="center">   <a href="https://github.com/HimanshiChaudhari/Heart-Disease-Predection-using-ML">     <img src="https://github-readme-stats.vercel.app/api/pin/?username=HimanshiChaudhari&repo=Heart-Disease-Predection-using-ML&theme=tokyonight" />   </a>   <a href="https://github.com/HimanshiChaudhari/Disney-Plus-Analysis-and-Dashboard">     <img src="https://github-readme-stats.vercel.app/api/pin/?username=HimanshiChaudhari&repo=Disney-Plus-Analysis-and-Dashboard&theme=tokyonight" />   </a>   <a href="https://github.com/HimanshiChaudhari/job-portal">     <img src="https://github-readme-stats.vercel.app/api/pin/?username=HimanshiChaudhari&repo=job-portal&theme=tokyonight" />   </a> </p>
 
-# 💭 Quote
+📊 Contribution Graph
 
-> "The best way to predict the future is to create it."
+<p align="center">   <img src="https://github-readme-activity-graph.vercel.app/graph?username=HimanshiChaudhari&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/> </p>
 
----
+📅 Contribution Activity
 
-⭐ Keep Learning • Keep Building • Keep Growing ⭐
+<p align="center">   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HimanshiChaudhari&theme=tokyonight" width="100%" alt="Contribution Activity"/> </p>
 
-<!---
-HimanshiChaudhari/HimanshiChaudhari is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=HimanshiChaudhari&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+</p>
