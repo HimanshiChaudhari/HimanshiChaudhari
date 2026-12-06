@@ -2,7 +2,10 @@
 
 <h3 align="center">🚀 Data Science Enthusiast | 🤖 Machine Learning & Deep Learning Explorer | 💻 C++ & Python Developer</h3>
 
-<p align="center">   <img src="[https://komarev.com/ghpvc/?username=HimanshiChaudhari&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=HimanshiChaudhari\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>   <img src="[https://img.shields.io/github/followers/HimanshiChaudhari?label=Followers&style=social](https://img.shields.io/github/followers/HimanshiChaudhari?label=Followers\&style=social)" alt="Followers"/> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=HimanshiChaudhari&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/HimanshiChaudhari?label=Followers&style=social" alt="GitHub Followers"/>
+</p>
 
 ---
 
