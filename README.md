@@ -168,11 +168,10 @@
 - ☁️ Cloud Computing & Data Engineering
 
 ---
-
 # 📈 Coding Profiles
 
-[![LeetCode](https://skillicons.dev/icons?i=leetcode)](https://leetcode.com/u/Himanshichaudhari/)
-[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/HimanshiChaudhari)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Himanshichaudhari/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HimanshiChaudhari)
 
 ---
 
