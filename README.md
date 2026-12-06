@@ -168,37 +168,26 @@
 - ☁️ Cloud Computing & Data Engineering
 
 ---
+
 # 📈 Coding Profiles
 
-<p align="center">   <a href="https://leetcode.com/u/Himanshichaudhari/">     <img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>   </a>   <a href=""https://github.com/HimanshiChaudhari"">     <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   </a> </p>
+\<p align="center">   \<a href="[https://leetcode.com/u/Himanshichaudhari/](https://leetcode.com/u/Himanshichaudhari/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>   \</a>   \<a href="[https://github.com/HimanshiChaudhari](https://github.com/HimanshiChaudhari)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
 
 ---
 
 # 🌐 Connect With Me
 
-<p align="center">
-&#x20; <a href="[https://github.com/HimanshiChaudhari](https://github.com/HimanshiChaudhari)">
-&#x20;   <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; </a>
-&#x20; <a href="mailto\:himanshi.12349\@gmail.com">
-&#x20;   <img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; </a>
-</p>
+\<p align="center">   \<a href="[https://github.com/HimanshiChaudhari](https://github.com/HimanshiChaudhari)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="mailto\:himanshi.12349\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
 
 ---
 
 # 💭 Quote
 
-<p>
-&#x20; <i>"The best way to predict the future is to create it."</i>
-&#x20; <br/>
-
-</p>
+\<p align="center">   \<i>"Security is not a product, it's a process."\</i>   \<br/>   — Bruce Schneier \</p>
 
 ---
 
-<p>
-&#x20; ⭐ Keep Learning • Keep Building ⭐
-</p>
-
+\<p align="center">
+&#x20; ⭐ Keep Learning • Keep Building • Keep Securing ⭐
+\</p>
 
