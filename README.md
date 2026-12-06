@@ -5,9 +5,9 @@ Hi 👋, I'm Himanshi Chaudhari
 
 ![Profile Views](https://komarev.com/ghpvc/?username=HimanshiChaudhari&label=Profile%20Views&color=0e75b6&style=flat)
 ![Followers](https://img.shields.io/github/followers/HimanshiChaudhari?label=Followers&style=social)
-</p>
----
 
+---
+</p>
 # 👩‍💻 About Me
 
 <img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
