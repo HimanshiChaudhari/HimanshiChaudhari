@@ -34,7 +34,7 @@
 
 ## 🌐 Frontend Development
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,react)
+![My Skills](https://skillicons.dev/icons?i=html,css,js)
 
 ---
 
