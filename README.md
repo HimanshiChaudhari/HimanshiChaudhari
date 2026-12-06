@@ -1,13 +1,11 @@
-<p align="center">
-# Hi 👋, I'm Himanshi Chaudhari
+\<h1 align="center">Hi 👋, I'm Himanshi Chaudhari\</h1>
 
-### 🚀 Data Science Enthusiast | 🤖 Machine Learning & Deep Learning Explorer | 💻 C++ & Python Developer
+\<h3 align="center">🚀 Data Science Enthusiast | 🤖 Machine Learning & Deep Learning Explorer | 💻 C++ & Python Developer\</h3>
 
-![Profile Views](https://komarev.com/ghpvc/?username=HimanshiChaudhari&label=Profile%20Views&color=0e75b6&style=flat)
-![Followers](https://img.shields.io/github/followers/HimanshiChaudhari?label=Followers&style=social)
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=HimanshiChaudhari&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=HimanshiChaudhari\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>   \<img src="[https://img.shields.io/github/followers/HimanshiChaudhari?label=Followers&style=social](https://img.shields.io/github/followers/HimanshiChaudhari?label=Followers\&style=social)" alt="Followers"/> \</p>
 
 ---
-</p>
+
 # 👩‍💻 About Me
 
 <img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
