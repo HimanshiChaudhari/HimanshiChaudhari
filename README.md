@@ -171,23 +171,24 @@
 
 # 📈 Coding Profiles
 
-\<p align="center">   \<a href="[https://leetcode.com/u/Himanshichaudhari/](https://leetcode.com/u/Himanshichaudhari/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>   \</a>   \<a href="[https://github.com/HimanshiChaudhari](https://github.com/HimanshiChaudhari)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
+[![LeetCode](https://skillicons.dev/icons?i=leetcode)](https://leetcode.com/u/Himanshichaudhari/)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/HimanshiChaudhari)
 
 ---
 
 # 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/HimanshiChaudhari](https://github.com/HimanshiChaudhari)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="mailto\:himanshi.12349\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/HimanshiChaudhari)
+[![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:himanshi.12349@gmail.com)
 
 ---
 
 # 💭 Quote
 
-\<p align="center">   \<i>"Security is not a product, it's a process."\</i>   \<br/>   — Bruce Schneier \</p>
+> “The best way to predict the future is to create it.” 
 
 ---
 
-\<p align="center">
-&#x20; ⭐ Keep Learning • Keep Building • Keep Securing ⭐
-\</p>
-
+<p align="center">
+  ⭐ Keep Learning • Keep Building ⭐
+</p>
