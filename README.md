@@ -138,6 +138,7 @@
 - ✅ Generative AI — Infosys Springboard
 - ✅ Google Bits and Bytes of Computer Networking
 - ✅ Generative AI: Prompt Engineering — Infosys Springboard
+- ✅ Advanced Computer Networks — NPTEL
 
 ---
 
